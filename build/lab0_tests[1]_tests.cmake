@@ -1,5 +1,0 @@
-add_test([=[Lab0.ExactString]=]  /Users/quan/Lab0_Helloworld/build/lab0_tests [==[--gtest_filter=Lab0.ExactString]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[Lab0.ExactString]=]  PROPERTIES WORKING_DIRECTORY /Users/quan/Lab0_Helloworld/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-add_test([=[Lab0.NoTrailingNewlineInFunction]=]  /Users/quan/Lab0_Helloworld/build/lab0_tests [==[--gtest_filter=Lab0.NoTrailingNewlineInFunction]==] --gtest_also_run_disabled_tests)
-set_tests_properties([=[Lab0.NoTrailingNewlineInFunction]=]  PROPERTIES WORKING_DIRECTORY /Users/quan/Lab0_Helloworld/build SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==])
-set(  lab0_tests_TESTS Lab0.ExactString Lab0.NoTrailingNewlineInFunction)

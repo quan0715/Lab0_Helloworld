@@ -1,5 +1,0 @@
-if(EXISTS "/Users/quan/Lab0_Helloworld/build/lab0_tests[1]_tests.cmake")
-  include("/Users/quan/Lab0_Helloworld/build/lab0_tests[1]_tests.cmake")
-else()
-  add_test(lab0_tests_NOT_BUILT lab0_tests_NOT_BUILT)
-endif()
