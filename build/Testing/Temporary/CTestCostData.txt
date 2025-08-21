@@ -1,0 +1,4 @@
+Lab0.HelloWorldOutput 0 0
+Lab.HelloWorldOutput 1 0
+---
+Lab.HelloWorldOutput
